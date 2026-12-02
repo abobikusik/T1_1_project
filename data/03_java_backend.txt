@@ -1,0 +1,7 @@
+Желаемая должность: Java-разработчик
+Опыт работы:
+2019–н.в. — платёжный сервис, ведущий разработчик.
+Разрабатывал микросервисы платёжного шлюза на Java (Spring Boot), интеграции с банками, проектирование REST API.
+Работа под высокой нагрузкой, оптимизация запросов к PostgreSQL, очереди на Kafka и RabbitMQ.
+Code review, наставничество, автотесты на JUnit. Docker, Kubernetes, CI/CD в GitLab.
+Навыки: Java, Spring, PostgreSQL, Kafka, RabbitMQ, Docker, Kubernetes, Linux

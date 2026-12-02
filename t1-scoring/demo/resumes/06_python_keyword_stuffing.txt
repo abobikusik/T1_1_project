@@ -1,0 +1,3 @@
+Желаемая должность: Разработчик
+Навыки: Python, FastAPI, Django, PostgreSQL, Kafka, RabbitMQ, Docker, CI/CD, Linux, Git, REST API, asyncio
+О себе: ответственный, коммуникабельный, быстро обучаюсь. Опыта коммерческой разработки нет, прошёл онлайн-курсы.
